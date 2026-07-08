@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Revitalle Beauty | Clínica de Estética em Quixeramobim</title>
+  <meta name="description" content="Clínica de estética em Quixeramobim especializada em harmonização facial, botox, limpeza de pele e procedimentos estéticos com atendimento personalizado." />
+  <meta name="keywords" content="clínica de estética, Quixeramobim, harmonização facial, botox, limpeza de pele, microagulhamento, bioestimuladores, beleza" />
+  <meta name="robots" content="index, follow" />
+  <meta name="language" content="pt-BR" />
+  <meta name="author" content="Revitalle Beauty" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Revitalle Beauty | Clínica de Estética em Quixeramobim" />
+  <meta property="og:description" content="Clínica de estética em Quixeramobim especializada em harmonização facial, botox e procedimentos estéticos com atendimento personalizado." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://revitallebeauty.com.br" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=1200&q=80" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Revitalle Beauty | Clínica de Estética em Quixeramobim" />
+  <meta name="twitter:description" content="Clínica de estética em Quixeramobim especializada em harmonização facial, botox e procedimentos estéticos." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=1200&q=80" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Revitalle Beauty",
+    "description": "Clínica de estética em Quixeramobim especializada em harmonização facial, botox, limpeza de pele e procedimentos estéticos.",
+    "url": "https://revitallebeauty.com.br",
+    "telephone": "+5588999999999",
+    "email": "contato@revitallebeauty.com.br",
+    "image": "https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=1200&q=80",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Principal, 123",
+      "addressLocality": "Quixeramobim",
+      "addressRegion": "CE",
+      "postalCode": "63800-000",
+      "addressCountry": "BR"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "300",
+      "bestRating": "5"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "13:00"
+      }
+    ],
+    "priceRange": "$$",
+    "areaServed": [
+      {"@type": "City", "name": "Quixeramobim"},
+      {"@type": "City", "name": "Quixadá"},
+      {"@type": "City", "name": "Boa Viagem"},
+      {"@type": "City", "name": "Senador Pompeu"},
+      {"@type": "City", "name": "Madalena"}
+    ]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/src/css/style.css" />
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=1600&q=85" fetchpriority="high" />
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container header__container">
+      <a href="#hero" class="header__logo" aria-label="Revitalle Beauty - Voltar ao início">
+        <span class="header__logo-icon">✦</span>
+        <span class="header__logo-text">Revitalle <span>Beauty</span></span>
+      </a>
+
+      <nav class="header__nav" id="headerNav" aria-label="Navegação principal">
+        <button class="header__nav-close" id="navClose" aria-label="Fechar menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+        <ul class="header__nav-list">
+          <li><a href="#hero" class="header__nav-link">Início</a></li>
+          <li><a href="#procedimentos" class="header__nav-link">Procedimentos</a></li>
+          <li><a href="#resultados" class="header__nav-link">Resultados</a></li>
+          <li><a href="#depoimentos" class="header__nav-link">Depoimentos</a></li>
+          <li><a href="#contato" class="header__nav-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--small header__cta">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <button class="header__menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=1600&q=85"
+          alt="Clínica de estética premium"
+          class="hero__image"
+          width="1600"
+          height="900"
+          loading="eager"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__container">
+        <div class="hero__content fade-in-up">
+          <span class="hero__badge">✦ Excelência em estética</span>
+          <h1 class="hero__title">Realce sua beleza com segurança e sofisticação.</h1>
+          <p class="hero__subtitle">Tratamentos estéticos personalizados para elevar sua autoestima com tecnologia, cuidado e atendimento humanizado.</p>
+          <div class="hero__actions">
+            <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large hero__cta">
+              Agendar Avaliação
+            </a>
+            <a href="#procedimentos" class="btn btn--outline btn--large hero__cta-secondary">
+              Conhecer Procedimentos
+            </a>
+          </div>
+          <div class="hero__rating fade-in-up">
+            <div class="hero__stars">
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <span class="hero__rating-text">Mais de <strong>300 clientes</strong> satisfeitas</span>
+          </div>
+          <div class="hero__badges fade-in-up">
+            <span class="hero__badge-item">✔ Atendimento Humanizado</span>
+            <span class="hero__badge-item">✔ Ambiente Premium</span>
+            <span class="hero__badge-item">✔ Equipamentos Modernos</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROCEDURES ========== -->
+    <section class="section procedures" id="procedimentos">
+      <div class="container">
+        <div class="section__header fade-in-up">
+          <span class="section__tag">Nossos Serviços</span>
+          <h2 class="section__title">Procedimentos</h2>
+          <p class="section__desc">Soluções estéticas completas para realçar sua beleza natural com resultados sutis e elegantes.</p>
+        </div>
+        <div class="procedures__grid">
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Botox</h3>
+            <p class="procedure-card__desc">Suavização de rugas e linhas de expressão com resultados naturais e duradouros.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Botox" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="12" cy="12" r="1.5"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Preenchimento Facial</h3>
+            <p class="procedure-card__desc">Restauração de volume e contorno facial com ácido hialurônico para um visual rejuvenescido.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Preenchimento%20Facial" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                <line x1="9" y1="9" x2="9.01" y2="9"/>
+                <line x1="15" y1="9" x2="15.01" y2="9"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Limpeza de Pele</h3>
+            <p class="procedure-card__desc">Limpeza profunda com extração de cravos e aplicação de ativos para pele radiante.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Limpeza%20de%20Pele" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Microagulhamento</h3>
+            <p class="procedure-card__desc">Estimulação de colágeno para rejuvenescimento, cicatrizes de acne e textura da pele.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Microagulhamento" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Bioestimuladores</h3>
+            <p class="procedure-card__desc">Estimulação natural de colágeno para flacidez facial e corporal com resultados progressivos.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Bioestimuladores" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+          <article class="procedure-card fade-in-up">
+            <div class="procedure-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3 class="procedure-card__title">Harmonização Facial</h3>
+            <p class="procedure-card__desc">Conjunto de procedimentos para equilibrar proporções faciais com resultados naturais.</p>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20saber%20mais%20sobre%20Harmonização%20Facial" target="_blank" rel="noopener noreferrer" class="procedure-card__link">Saiba mais →</a>
+          </article>
+        </div>
+        <div class="procedures__cta fade-in-up">
+          <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">
+            Agendar Avaliação Gratuita
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="section why-choose" id="porque-escolher">
+      <div class="container">
+        <div class="section__header fade-in-up">
+          <span class="section__tag">Diferenciais</span>
+          <h2 class="section__title">Por que escolher a Revitalle Beauty?</h2>
+          <p class="section__desc">Cuidamos de cada detalhe para proporcionar a melhor experiência estética da região.</p>
+        </div>
+        <div class="why-choose__grid">
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">01</div>
+            <h3 class="why-card__title">Profissionais Qualificados</h3>
+            <p class="why-card__desc">Equipe especializada e em constante atualização para oferecer o que há de melhor em estética.</p>
+          </div>
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">02</div>
+            <h3 class="why-card__title">Atendimento Personalizado</h3>
+            <p class="why-card__desc">Cada paciente é única. Seu plano de tratamento é desenhado especialmente para você.</p>
+          </div>
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">03</div>
+            <h3 class="why-card__title">Equipamentos Modernos</h3>
+            <p class="why-card__desc">Tecnologia de ponta para procedimentos seguros, eficazes e com resultados superiores.</p>
+          </div>
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">04</div>
+            <h3 class="why-card__title">Resultados Naturais</h3>
+            <p class="why-card__desc">Prezamos pela naturalidade. Realçamos sua beleza sem perder sua essência.</p>
+          </div>
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">05</div>
+            <h3 class="why-card__title">Protocolos Seguros</h3>
+            <p class="why-card__desc">Todos os procedimentos seguem rigorosos padrões de segurança e biossegurança.</p>
+          </div>
+          <div class="why-card fade-in-up">
+            <div class="why-card__number">06</div>
+            <h3 class="why-card__title">Ambiente Aconchegante</h3>
+            <p class="why-card__desc">Espaço pensado para seu bem-estar, com conforto, privacidade e atmosfera premium.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BEFORE AND AFTER ========== -->
+    <section class="section results" id="resultados">
+      <div class="container">
+        <div class="section__header fade-in-up">
+          <span class="section__tag">Portfólio</span>
+          <h2 class="section__title">Antes e Depois</h2>
+          <p class="section__desc">Resultados reais que falam por si. Transformações sutis e elegantes.</p>
+        </div>
+        <p class="results__section-caption fade-in-up">Resultados reais.</p>
+        <div class="results__gallery fade-in-up">
+          <div class="results__slider" id="resultsSlider">
+            <div class="results__slide active">
+              <div class="results__compare">
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=80" alt="Resultado de harmonização facial - Antes" width="600" height="450" loading="lazy" />
+                  <span class="results__label">Antes</span>
+                </div>
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80" alt="Resultado de harmonização facial - Depois" width="600" height="450" loading="lazy" />
+                  <span class="results__label results__label--after">Depois</span>
+                </div>
+              </div>
+              <p class="results__caption">Harmonização Facial — Resultado natural e elegante</p>
+            </div>
+            <div class="results__slide">
+              <div class="results__compare">
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600&q=80" alt="Resultado de botox - Antes" width="600" height="450" loading="lazy" />
+                  <span class="results__label">Antes</span>
+                </div>
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1609352834186-4974e296f2c8?w=600&q=80" alt="Resultado de botox - Depois" width="600" height="450" loading="lazy" />
+                  <span class="results__label results__label--after">Depois</span>
+                </div>
+              </div>
+              <p class="results__caption">Botox — Suavização de linhas de expressão</p>
+            </div>
+            <div class="results__slide">
+              <div class="results__compare">
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=80" alt="Resultado de limpeza de pele - Antes" width="600" height="450" loading="lazy" />
+                  <span class="results__label">Antes</span>
+                </div>
+                <div class="results__image-wrapper">
+                  <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Resultado de limpeza de pele - Depois" width="600" height="450" loading="lazy" />
+                  <span class="results__label results__label--after">Depois</span>
+                </div>
+              </div>
+              <p class="results__caption">Limpeza de Pele — Pele radiante e revitalizada</p>
+            </div>
+          </div>
+          <div class="results__controls">
+            <button class="results__dot active" data-index="0" aria-label="Ver resultado 1"></button>
+            <button class="results__dot" data-index="1" aria-label="Ver resultado 2"></button>
+            <button class="results__dot" data-index="2" aria-label="Ver resultado 3"></button>
+          </div>
+        </div>
+        <div class="results__cta fade-in-up">
+          <a href="https://wa.me/5588999999999?text=Olá!%20Quero%20ver%20mais%20resultados%20e%20agendar%20minha%20avaliação" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">
+            Quero Transformar Minha Autoestima
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <div class="section__header fade-in-up">
+          <span class="section__tag">Depoimentos</span>
+          <h2 class="section__title">O que nossas clientes dizem</h2>
+          <p class="section__desc">A satisfação de quem confiou no nosso trabalho é a nossa maior recompensa.</p>
+        </div>
+        <div class="testimonials__carousel fade-in-up" id="testimonialsCarousel">
+          <div class="testimonials__track" id="testimonialsTrack">
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="testimonial-card__text">"Amei meu resultado! Atendimento impecável e ambiente maravilhoso. Fiz harmonização facial e o resultado superou minhas expectativas."</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="Foto de Ana Maria" class="testimonial-card__avatar" loading="lazy" />
+                <div>
+                  <strong class="testimonial-card__name">Ana Maria</strong>
+                  <span class="testimonial-card__location">Quixeramobim</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="testimonial-card__text">"Profissionais extremamente competentes e atenciosas. O ambiente é lindo e transmite muita confiança. Recomendo de olhos fechados!"</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Foto de Carla Santos" class="testimonial-card__avatar" loading="lazy" />
+                <div>
+                  <strong class="testimonial-card__name">Carla Santos</strong>
+                  <span class="testimonial-card__location">Quixadá</span>
+                </div>
+              </div>
+            </article>
+            <article class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="#C8A97E"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <p class="testimonial-card__text">"Fiz limpeza de pele e microagulhamento. Minha pele está simplesmente linda! Atendimento nota 10, super recomendo a todas!"</p>
+              <div class="testimonial-card__author">
+                <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80&q=80" alt="Foto de Juliana Oliveira" class="testimonial-card__avatar" loading="lazy" />
+                <div>
+                  <strong class="testimonial-card__name">Juliana Oliveira</strong>
+                  <span class="testimonial-card__location">Boa Viagem</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="testimonials__controls">
+            <button class="testimonials__dot active" data-index="0" aria-label="Depoimento 1"></button>
+            <button class="testimonials__dot" data-index="1" aria-label="Depoimento 2"></button>
+            <button class="testimonials__dot" data-index="2" aria-label="Depoimento 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about" id="sobre">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__content fade-in-up">
+            <span class="section__tag">Sobre Nós</span>
+            <h2 class="section__title">Nossa Missão</h2>
+            <p class="about__text">
+              Na <strong>Revitalle Beauty</strong>, acreditamos que a verdadeira beleza nasce do equilíbrio entre ciência, cuidado e autoestima. Somos uma clínica de estética em Quixeramobim dedicada a transformar vidas através de procedimentos estéticos seguros, personalizados e com resultados naturais.
+            </p>
+            <p class="about__text">
+              Nossa equipe de profissionais altamente qualificados une tecnologia de ponta a um atendimento humanizado, criando experiências únicas que elevam sua confiança e bem-estar. Cada tratamento é desenhado com exclusividade para respeitar sua individualidade e realçar sua beleza única.
+            </p>
+            <div class="about__features">
+              <div class="about__feature">
+                <span class="about__feature-icon">✦</span>
+                <span>+5 anos de experiência</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon">✦</span>
+                <span>+300 clientes satisfeitas</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon">✦</span>
+                <span>Tecnologia importada</span>
+              </div>
+            </div>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Revitalle%20Beauty" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+              Fale Conosco
+            </a>
+          </div>
+          <div class="about__image-wrapper fade-in-up">
+            <img
+              src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=85"
+              alt="Equipe de profissionais da Revitalle Beauty"
+              width="600"
+              height="500"
+              loading="lazy"
+              class="about__image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LOCATION ========== -->
+    <section class="section location" id="contato">
+      <div class="container">
+        <div class="section__header fade-in-up">
+          <span class="section__tag">Localização</span>
+          <h2 class="section__title">Onde estamos</h2>
+          <p class="section__desc">Atendemos Quixeramobim e toda a região.</p>
+        </div>
+        <div class="location__content fade-in-up">
+          <div class="location__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31773.375!2d-39.306!3d-5.201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7bb0e0a6d2d8c9b%3A0x12345!2sQuixeramobim%2C+CE!5e0!3m2!1spt-BR!2sbr!4v1"
+              width="100%"
+              height="400"
+              style="border:0;border-radius:18px;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa de localização da Revitalle Beauty"
+            ></iframe>
+          </div>
+          <div class="location__info">
+            <div class="location__cities">
+              <h3 class="location__subtitle">Cidades atendidas</h3>
+              <ul class="location__list">
+                <li class="location__city">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Quixeramobim
+                </li>
+                <li class="location__city">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Quixadá
+                </li>
+                <li class="location__city">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Boa Viagem
+                </li>
+                <li class="location__city">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Senador Pompeu
+                </li>
+                <li class="location__city">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C8A97E" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Madalena
+                </li>
+              </ul>
+            </div>
+            <div class="location__contact">
+              <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--large">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Fale Conosco pelo WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA ========== -->
+    <section class="section final-cta" id="agendar">
+      <div class="final-cta__bg">
+        <img
+          src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1600&q=85"
+          alt="Clínica Revitalle Beauty"
+          class="final-cta__image"
+          width="1600"
+          height="900"
+          loading="lazy"
+        />
+        <div class="final-cta__overlay"></div>
+      </div>
+      <div class="container final-cta__container">
+        <div class="final-cta__content fade-in-up">
+          <span class="final-cta__tag">✦ Transformação</span>
+          <h2 class="final-cta__title">Pronta para cuidar da sua autoestima?</h2>
+          <p class="final-cta__desc">
+            Dê o primeiro passo para se sentir ainda mais bonita e confiante. Agende sua avaliação gratuita e descubra o tratamento ideal para você.
+          </p>
+          <a
+            href="https://wa.me/5588999999999?text=Olá!%20Quero%20Agendar%20Minha%20Avaliação"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--xl final-cta__btn"
+          >
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Quero Agendar Minha Avaliação
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logo-icon">✦</span>
+            <span class="footer__logo-text">Revitalle <span>Beauty</span></span>
+          </div>
+          <p class="footer__desc">Sua autoestima é a nossa maior prioridade. Transformando vidas através da estética com excelência, segurança e cuidado.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com/revitallebeauty" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Revitalle%20Beauty" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="WhatsApp">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__info">
+          <div class="footer__info-item">
+            <h4 class="footer__info-title">Endereço</h4>
+            <address class="footer__info-text">
+              Rua Principal, 123<br />
+              Centro - Quixeramobim/CE<br />
+              CEP: 63800-000
+            </address>
+          </div>
+          <div class="footer__info-item">
+            <h4 class="footer__info-title">Horários</h4>
+            <p class="footer__info-text">
+              Seg a Sex: 08h - 19h<br />
+              Sábado: 08h - 13h
+            </p>
+          </div>
+          <div class="footer__info-item">
+            <h4 class="footer__info-title">Contato</h4>
+            <p class="footer__info-text">
+              (88) 99999-9999<br />
+              contato@revitallebeauty.com.br
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 Revitalle Beauty. Todos os direitos reservados.</p>
+        <p class="footer__attribution">Feito com ❤️ para Quixeramobim e região.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/5588999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsappFloat"
+    aria-label="Fale conosco pelo WhatsApp"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float__tooltip">Fale conosco</span>
+  </a>
+
+  <!-- ========== JAVASCRIPT ========== -->
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
